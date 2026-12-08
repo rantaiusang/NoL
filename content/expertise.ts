@@ -61,7 +61,7 @@ export const domains: Domain[] = [
       {
         stage: "demonstrated",
         items: ["This portfolio website — design system, accessible components, and static-first architecture built from scratch"],
-        evidence: [{ label: "This website", href: "/" }],
+              evidence: [{ label: "Case study", href: "/projects/nol-personal-platform" }],
       },
     ],
   },
